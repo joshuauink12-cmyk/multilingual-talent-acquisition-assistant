@@ -1,0 +1,9 @@
+node_modules/
+dist/
+work/
+output/
+test-results/
+playwright-report/
+.vercel/
+.env*
+.DS_Store
